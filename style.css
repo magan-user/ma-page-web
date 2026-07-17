@@ -1,0 +1,7 @@
+body { background-color: #0f172a; color: #f8fafc; font-family: sans-serif; text-align: center; margin: 0; }
+.logo { font-size: 1.5rem; color: #0db7ed; padding: 20px; font-weight: bold; }
+h1 { font-size: 3rem; color: #28a745; margin-top: 50px; }
+.subtitle { color: #94a3b8; font-size: 1.2rem; margin-bottom: 40px; }
+.features { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.card { background: #1e293b; padding: 20px; border-radius: 10px; width: 200px; border: 1px solid #334155; }
+.card h3 { color: #0db7ed; }
